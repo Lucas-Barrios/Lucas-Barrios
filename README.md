@@ -1,6 +1,6 @@
 # Lucas Barrios
 
-**GTM Engineer and founder of [Rumvia](https://rumvia.io). I build agentic go-to-market systems for B2B companies in the EU, UK and South America. Agents do the work; people earn the trust.**
+**GTM Engineer and founder of [Rumvia](https://rumvia.io). I build agentic go-to-market systems for B2B companies in the UK, the US and Europe. Agents do the work; people earn the trust.**
 
 Agentic GTM · GTM Engineering · AI Automation · Evaluation
 
